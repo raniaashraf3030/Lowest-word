@@ -1,0 +1,13 @@
+function findShort(s){
+    let currentIndex = 0 
+  let splited = s.split(" ")
+  let pointer = splited[0]
+  console.log(splited)
+  for(let i = 1; i < splited.length; i++){
+      if(pointer.length > splited[i].length){
+          pointer = splited[i]
+      }
+  }
+ return pointer.length
+}
+
